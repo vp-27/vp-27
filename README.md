@@ -2,17 +2,17 @@
 
 CS, Finance, and Data Science at Rutgers — graduating May 2027.
 
-I like building software that's useful enough to keep using. Lately that's meant AI-assisted learning tools, fitness apps, and APIs for financial data. I also contributed to an internal AI platform during my summer 2026 internship with Amazon SCOT Finance.
+I build software at the intersection of applied AI, data, and product engineering. During my Summer 2026 internship with Amazon SCOT Finance, I contributed to internal AI and finance tooling.
 
 ### Projects
 
-- **GALE** — Adaptive algorithm practice and LLM-assisted grading. Built for web and iOS.
-- **GrindSheet** — Workout logging and progress tracking. Started on the web, then rebuilt for iOS with HealthKit. [Web source](https://github.com/vp-27/GrindSheet).
-- **Edgar Agent** — An API for extracting structured information from SEC filings.
+- **LLM Fine-Tuning & Inference Evaluation** — Evaluated LoRA adaptation and KV-prefix caching for Qwen3 8B using MLX. [Repository](https://github.com/vp-27/llm-inference-evaluation)
+- **GALE** — An adaptive algorithm-practice platform with a web app and native iOS companion. [Web](https://github.com/vp-27/gale-web) · [iOS](https://github.com/vp-27/gale-ios)
+- **GrindSheet** — A native SwiftUI workout tracker with HealthKit and Supabase; the original [web/PWA source](https://github.com/vp-27/GrindSheet) is also available.
+- **PerkPal** — A rewards-aggregation prototype built for Rutgers Shark Tank, finishing in the top 6 among 30+ teams. [Repository](https://github.com/vp-27/PerkPal)
 
 ### Tools
 
 [![Tech stack](https://skillicons.dev/icons?i=python,java,js,ts,swift,react,fastapi,postgres,supabase,docker,aws&theme=light)](https://skillicons.dev)
 
-SQL · MCP
-
+SQL · MCP · MLX
